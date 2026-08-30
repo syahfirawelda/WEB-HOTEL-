@@ -9,41 +9,28 @@ Projek pengembangan platform website resmi untuk cabang **Hotel Rangkayo Basa Pa
 
 Berikut adalah tautan resmi website yang telah aktif (*production*) dan dapat diakses publik:
 
-- 🌐 **Web Resmi Utama/Cabang 1:** [https://link-web-hotel-1.com](https://link-web-hotel-1.com) *(Ganti dengan URL asli)*
-- 🌐 **Web Resmi Cabang 2:** [https://link-web-hotel-2.com](https://link-web-hotel-2.com) *(Ganti dengan URL asli)*
-- 🌐 **Web Resmi Cabang 3:** [https://link-web-hotel-3.com](https://link-web-hotel-3.com) *(Ganti dengan URL asli)*
+- 🌐 **Web Resmi Cabang Rangkayo Basa Padang Panjang:** [https://padangpanjang.rangkayobasagroup.id/](https://padangpanjang.rangkayobasagroup.id/) 
+- 🌐 **Web Resmi Guest House Rangkayo Basa:** [https://guesthouse.rangkayobasagroup.id/](https://guesthouse.rangkayobasagroup.id/)
+- 🌐 **Web Resmi Lavin's by Rangkayo Basa:** [https://lavins.rangkayobasagroup.id/](https://lavins.rangkayobasagroup.id/) 
 
 ---
-
-## 📌 Deskripsi Projek & Peran
-
-Sebagai **IT Staff Intern** di **Hotel Rangkayo Basa Padang**, saya bertanggung jawab merancang, merintis, dan mempublikasikan platform informasi resmi untuk cabang hotel. Website ini berfungsi sebagai media publikasi profil hotel, katalog tipe kamar, fasilitas *meeting room* & *banquet*, serta portal informasi bagi calon tamu.
 
 ### 💼 Tanggung Jawab Utama:
 1. **Full-Stack Web Development:** Merancang antarmuka visual (*Front-End*) yang elegan sesuai standar *branding* hotel dan mengimplementasikan logika sistem (*Back-End*).
 2. **Katalog Kamar & Layanan:** Menyusun struktur informasi tipe kamar, harga, fasilitas pendukung, serta galeri foto interaktif.
-3. **Deployment & Server Setup:** Mengelola konfigurasi *hosting*, domain, dan pengunggahan berkas sistem hingga website siap digunakan (*live*).
-4. **Optimization & Responsiveness:** Memastikan antarmuka responsif di semua perangkat (Desktop, Tablet, dan Mobile).
+3. **Optimization & Responsiveness:** Memastikan antarmuka responsif di semua perangkat (Desktop, Tablet, dan Mobile).
 
 ---
 
 ## ✨ Fitur Utama Platform
 
 - **Profil & Identitas Hotel:** Menampilkan sejarah, konsep, serta keunggulan layanan Hotel Rangkayo Basa Padang.
-- **Katalog Kamar & Fasilitas:** Informasi rincian kamar (*Deluxe, Superior, Suite*), ruang rapat/banquet, dan restoran.
+- **Katalog Kamar & Fasilitas:** Informasi rincian kamar ruang rapat/banquet, dan restoran.
 - **Informasi Lokasi & Kontak:** Integrasi Google Maps ke titik lokasi hotel serta akses langsung ke Kontak Reservasi/WhatsApp.
-- **Galeri Foto & Promo:** Dokumentasi visual suasana hotel serta penawaran paket promo khusus.
+
 
 ---
 
-## 🛠️ Arsitektur & Teknologi
-
-- **Front-End:** HTML5, CSS3, JavaScript, Bootstrap
-- **Back-End:** PHP
-- **Database:** MySQL
-- **Hosting & Domain:** cPanel Management & DNS Configuration
-
----
 
 ## 📸 Preview Tampilan Website
 
@@ -55,6 +42,6 @@ Sebagai **IT Staff Intern** di **Hotel Rangkayo Basa Padang**, saya bertanggung 
 
 ---
 
-## 👨‍💻 Pengembang
-**[Nama Kamu]**  
+##  Pengembang
+**[Welda Syahfira]**  
 *IT Staff Intern — Hotel Rangkayo Basa Padang*
