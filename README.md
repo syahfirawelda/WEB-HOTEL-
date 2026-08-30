@@ -1,5 +1,5 @@
-# WEB-HOTEL-
-# 🏨 Official Branch Websites - Hotel Rangkayo Basa Padang
+# WEB-HOTEL
+# 🏨 Official Branch Websites - Cabang Hotel Rangkayo Basa Padang
 
 Projek pengembangan platform website resmi untuk cabang **Hotel Rangkayo Basa Padang** yang dibangun dan dipublikasikan (*deploy*) selama masa program magang sebagai **IT Staff**.
 
@@ -28,17 +28,6 @@ Berikut adalah tautan resmi website yang telah aktif (*production*) dan dapat di
 - **Katalog Kamar & Fasilitas:** Informasi rincian kamar ruang rapat/banquet, dan restoran.
 - **Informasi Lokasi & Kontak:** Integrasi Google Maps ke titik lokasi hotel serta akses langsung ke Kontak Reservasi/WhatsApp.
 
-
----
-
-
-## 📸 Preview Tampilan Website
-
-### 1. Halaman Utama (Homepage Hotel Rangkayo Basa Padang)
-![Preview Web Hotel 1](assets/hotel1.png)
-
-### 2. Tampilan Katalog Kamar & Fasilitas
-![Preview Web Hotel 2](assets/hotel2.png)
 
 ---
 
